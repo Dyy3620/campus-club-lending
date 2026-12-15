@@ -1,8 +1,8 @@
 <template>
   <AuthShell
     kicker="JOIN THE STATION"
-    headline="注册一个账号，让下一次活动准备得更从容。"
-    copy="普通账号即可浏览物资和提交借用申请；审核、借出与归还由物资管理员在后台处理。"
+    headline="注册账号，让活动准备更从容。"
+    copy="普通账号可浏览物资、提交申请；审核与借还由管理员处理。"
   >
     <div class="form-head">
       <span class="form-kicker">新用户注册</span>

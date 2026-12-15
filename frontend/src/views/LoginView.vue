@@ -1,5 +1,5 @@
 <template>
-  <AuthShell kicker="WELCOME BACK">
+  <AuthShell kicker="WELCOME BACK" headline="让物资流动起来。">
     <div class="form-head">
       <span class="form-kicker">账号登录</span>
       <h2>欢迎回来</h2>
