@@ -1,0 +1,36 @@
+# ---- Java / Maven ----
+backend/target/
+*.class
+*.jar
+*.war
+*.log
+*.sql.bak
+
+# ---- Frontend ----
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+pnpm-debug.log*
+
+# ---- IDE ----
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# ---- Local runtime ----
+.toolchain/
+mysql-data/
+logs/
+uploads/
+.env
+.env.*
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
