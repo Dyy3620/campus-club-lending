@@ -246,9 +246,11 @@ mvn test
 
 ## 十、实验报告与截图
 
-- 实验报告：`docs/实验报告-社团物资驿站.docx`
-- 架构图：`docs/screenshots/architecture.png`
-- 功能截图：`docs/screenshots/`
+- 实验报告（Word）：[docs/实验报告-社团物资驿站.docx](docs/实验报告-社团物资驿站.docx)
+- 实验报告（PDF）：[docs/实验报告-社团物资驿站.pdf](docs/实验报告-社团物资驿站.pdf)
+- 架构图：[docs/screenshots/architecture.png](docs/screenshots/architecture.png)
+- 功能截图：[docs/screenshots/](docs/screenshots/)
+- 答辩提纲：[docs/答辩演示提纲.md](docs/答辩演示提纲.md)
 - 远程仓库：<https://github.com/Dyy3620/campus-club-lending>
 
 ## 十一、已知说明
