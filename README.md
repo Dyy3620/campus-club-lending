@@ -246,8 +246,9 @@ mvn test
 
 ## 十、实验报告与截图
 
-- 实验报告（Word）：[docs/实验报告-社团物资驿站.docx](docs/实验报告-社团物资驿站.docx)
-- 实验报告（PDF）：[docs/实验报告-社团物资驿站.pdf](docs/实验报告-社团物资驿站.pdf)
+- 实验报告（Word）：[docs/实验报告-社团物资驿站-2026-12-23-v7-最终版.docx](docs/实验报告-社团物资驿站-2026-12-23-v7-最终版.docx)
+- 实验报告（PDF）：[docs/实验报告-社团物资驿站-2026-12-23-v7-最终版.pdf](docs/实验报告-社团物资驿站-2026-12-23-v7-最终版.pdf)
+- 报告截图与验证材料：[docs/screenshots/report-2026-12-23/](docs/screenshots/report-2026-12-23/)
 - 架构图：[docs/screenshots/architecture.png](docs/screenshots/architecture.png)
 - 功能截图：[docs/screenshots/](docs/screenshots/)
 - 答辩提纲：[docs/答辩演示提纲.md](docs/答辩演示提纲.md)
@@ -258,4 +259,3 @@ mvn test
 1. 本项目课程考查重点为业务闭环和工程规范，JWT 密钥、数据库密码使用课程演示配置，生产环境应改为环境变量/密钥管理。
 2. 试卷中的 Spring Boot 4.1.11 尚未发布，使用当前 4.1.x 最新版 4.1.3（见上方版本说明）。
 3. 前端构建体积主要来自 Element Plus 与 ECharts，演示环境不受影响；后续可按路由进一步拆包。
-
