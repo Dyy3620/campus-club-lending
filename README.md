@@ -33,7 +33,7 @@
 | 前端 | Vue 3.5、Vue Router 5、Vite 8、Element Plus、Axios、ECharts 6 |
 | 工具 | Git、GitHub、Playwright（本地页面自测） |
 
-> **版本说明**：试卷要求写的是 Spring Boot 4.1.11，但 Maven 中央仓库当前 4.1.x 系列最新版本为 4.1.3，4.1.11 尚未发布。本项目采用最接近的 Spring Boot 4.1.3，仍满足“Spring Boot 4.x + Java 21 + MySQL 8 + Maven”的硬性技术栈要求。
+> **版本说明**：试卷要求写的是 Spring Boot 4.1.11，但 Maven 中央仓库当前没有 4.1.11，4.1.x 系列最新版本为 4.1.4。本项目采用 Spring Boot 4.1.3，仍满足“Spring Boot 4.x + Java 21 + MySQL 8 + Maven”的硬性技术栈要求。
 
 ## 三、核心功能
 
@@ -246,8 +246,8 @@ mvn test
 
 ## 十、实验报告与截图
 
-- 实验报告（Word）：[docs/实验报告-社团物资驿站-2026-12-23-v7-最终版.docx](docs/实验报告-社团物资驿站-2026-12-23-v7-最终版.docx)
-- 实验报告（PDF）：[docs/实验报告-社团物资驿站-2026-12-23-v7-最终版.pdf](docs/实验报告-社团物资驿站-2026-12-23-v7-最终版.pdf)
+- 实验报告（Word）：[docs/实验报告-社团物资驿站-2026-12-23-v10-最终版.docx](docs/实验报告-社团物资驿站-2026-12-23-v10-最终版.docx)
+- 实验报告（PDF）：[docs/实验报告-社团物资驿站-2026-12-23-v10-最终版.pdf](docs/实验报告-社团物资驿站-2026-12-23-v10-最终版.pdf)
 - 报告截图与验证材料：[docs/screenshots/report-2026-12-23/](docs/screenshots/report-2026-12-23/)
 - 架构图：[docs/screenshots/architecture.png](docs/screenshots/architecture.png)
 - 功能截图：[docs/screenshots/](docs/screenshots/)
@@ -257,5 +257,5 @@ mvn test
 ## 十一、已知说明
 
 1. 本项目课程考查重点为业务闭环和工程规范，JWT 密钥、数据库密码使用课程演示配置，生产环境应改为环境变量/密钥管理。
-2. 试卷中的 Spring Boot 4.1.11 尚未发布，使用当前 4.1.x 最新版 4.1.3（见上方版本说明）。
+2. 试卷中的 Spring Boot 4.1.11 尚未发布；本项目使用 Spring Boot 4.1.3，当前 4.1.x 最新版为 4.1.4（见上方版本说明）。
 3. 前端构建体积主要来自 Element Plus 与 ECharts，演示环境不受影响；后续可按路由进一步拆包。
